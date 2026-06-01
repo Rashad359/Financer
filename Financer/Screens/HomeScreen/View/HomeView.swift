@@ -45,7 +45,6 @@ struct HomeView: View {
                 .padding(.horizontal, 20)
             }
         }
-        .ignoresSafeArea()
         .navigationDestination(item: $navigation, destination: { nav in
             switch nav {
             case .expense:
@@ -136,7 +135,6 @@ extension HomeView {
         .padding(20)
         .roundedRectBackground(cornerRadius: 18, color: .customBlack)
         .shadow(radius: 10)
-        .padding(.top, 45)
     }
     
     private var setFinancialBudgetBanner: some View {
